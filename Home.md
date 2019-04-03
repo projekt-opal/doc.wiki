@@ -1,0 +1,1 @@
+* Textual documentation is available in the official  [deliverables](http://projekt-opal.de/en/results/deliverables/)
