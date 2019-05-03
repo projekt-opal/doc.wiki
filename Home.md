@@ -17,6 +17,9 @@
   Specification: https://www.dcat-ap.de/def/
 * Data Quality Vocabulary (DQV)  
   Specification: https://www.w3.org/TR/vocab-dqv/
+* Jena vocabularies  
+  https://jena.apache.org/documentation/javadoc/jena/index.html?org/apache/jena/vocabulary/package-summary.html
+
 
 ## Java
 
