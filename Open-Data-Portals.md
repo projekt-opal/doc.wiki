@@ -2,6 +2,12 @@
 
 * mCLOUD  
   https://www.mcloud.de/
+* GovData  
+  https://www.govdata.de/
+* European Data Portal  
+  https://www.europeandataportal.eu/
+* MDM  
+  https://www.mdm-portal.de/
 * Open.NRW  
   https://open.nrw/
 * Kreis Paderborn: Geoportal  
