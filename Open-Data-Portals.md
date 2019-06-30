@@ -17,3 +17,5 @@
 
 * Open.NRW: Kommentierte Linkliste  
   https://open.nrw/kommentierte-linkliste
+* Zenodo: Linked Data  
+  https://zenodo.org/communities/linkeddata/
