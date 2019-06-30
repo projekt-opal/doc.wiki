@@ -1,10 +1,22 @@
-* Data Catalog Vocabulary (DCAT)  
-  Specification: https://www.w3.org/TR/vocab-dcat/
-* DCAT Application Profile for data portals in Europe (DCAT-AP)  
-  Releases: https://joinup.ec.europa.eu/solution/dcat-application-profile-data-portals-europe/releases
-* Data Quality Vocabulary Application Profile Germany (DCAT-AP.de)  
-  Specification: https://www.dcat-ap.de/def/
-* Data Quality Vocabulary (DQV)  
-  Specification: https://www.w3.org/TR/vocab-dqv/
-* Jena vocabularies  
-  https://jena.apache.org/documentation/javadoc/jena/index.html?org/apache/jena/vocabulary/package-summary.html
+## Data Catalog Vocabulary (DCAT)  
+* https://www.w3.org/TR/vocab-dcat/
+* https://www.w3.org/TR/vocab-dcat/dcat-model.jpg
+* https://www.w3.org/TR/vocab-dcat-2/
+
+## DCAT Application Profile for data portals in Europe (DCAT-AP)  
+* https://joinup.ec.europa.eu/solution/dcat-application-profile-data-portals-europe/releases
+* https://joinup.ec.europa.eu/sites/default/files/distribution/access_url/2019-05/ef3c9392-e38a-40d0-8bf0-b5a847ffae49/DCAT-AP_1.2.1.PNG
+
+## Data Quality Vocabulary Application Profile Germany (DCAT-AP.de)  
+* https://www.dcat-ap.de/def/
+* https://www.dcat-ap.de/def/dcatde/1.0.2/uml/modelio.pdf
+
+## Data Quality Vocabulary (DQV)  
+* https://www.w3.org/TR/vocab-dqv/
+* https://www.w3.org/TR/vocab-dqv/DataQuality0.2.9.svg
+
+## Jena vocabularies  
+* https://jena.apache.org/documentation/javadoc/jena/index.html?org/apache/jena/vocabulary/package-summary.html
+
+
+![](https://www.w3.org/TR/vocab-dcat/dcat-model.jpg)
