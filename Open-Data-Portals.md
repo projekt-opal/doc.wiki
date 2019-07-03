@@ -8,6 +8,8 @@
   https://www.europeandataportal.eu/
 * MDM  
   https://www.mdm-portal.de/
+* Open Data Monitor  
+  https://opendatamonitor.eu/
 * Open.NRW  
   https://open.nrw/
 * Kreis Paderborn: Geoportal  
