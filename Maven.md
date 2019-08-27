@@ -4,7 +4,8 @@
 
 Use the page [Creating a personal access token for the command line](https://help.github.com/en/articles/creating-a-personal-access-token-for-the-command-line) and get a _TOKEN_ for your _USERNAME_. Both are needed in the next step.
 
-### 2. Configuration of the repository
+### 2. Add the repository to your system
+
 Edit the file `~/.m2/settings.xml` and insert the code below.  
 Replace _USERNAME_ and _TOKEN_ with the data from the step above.
 ```
@@ -44,6 +45,20 @@ Replace _USERNAME_ and _TOKEN_ with the data from the step above.
     </server>
   </servers>
 </settings>
+```
+
+### Configure your Java project
+
+Edit the `pom.xml` of your project. Replace _REPOSITORY_ with the name of your repository.
+
+```
+<distributionManagement>
+   <repository>
+     <id>github-project-opal</id>
+     <name>GitHub project-opal Apache Maven Packages</name>
+     <url>https://maven.pkg.github.com/project-opal/REPOSITORY</url>
+   </repository>
+</distributionManagement>
 ```
 
 ## General information on GitHub
