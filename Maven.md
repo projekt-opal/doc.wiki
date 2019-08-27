@@ -47,9 +47,9 @@ Replace _USERNAME_ and _TOKEN_ with the data from the step above.
 </settings>
 ```
 
-### Configure your Java project
+### 3. Configure your Java project
 
-Edit the `pom.xml` of your project. Replace _REPOSITORY_ with the name of your repository.
+Edit the `pom.xml` of your project. Replace _REPOSITORY_ with the name of your GitHub repository.
 
 ```
 <distributionManagement>
