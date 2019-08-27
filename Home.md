@@ -5,6 +5,7 @@
 
 ### Crawler
 
+* https://github.com/projekt-opal/squirrel-portals-config
 * https://dice-group.github.io/squirrel.github.io/
 
 ## Metadata extraction
