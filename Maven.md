@@ -5,3 +5,48 @@
 * [Configuring Apache Maven for use with GitHub Package Registry](https://help.github.com/en/articles/configuring-apache-maven-for-use-with-github-package-registry)
 * [About GitHub Package Registry](https://help.github.com/en/articles/about-github-package-registry)
 * [Search for "Maven" in the GitHub community forums](https://github.community/t5/forums/searchpage/tab/message?q=maven)
+
+## Configuration steps for OPAL
+
+### 1. Authentication: [Creating a personal access token for the command line](https://help.github.com/en/articles/creating-a-personal-access-token-for-the-command-line)
+### 2. Configuration of the repository
+Edit the file `~/.m2/settings.xml` and insert the code below.  
+Replace _USERNAME_ and _TOKEN_ with the data from the step above.
+```
+<settings xmlns="http://maven.apache.org/SETTINGS/1.0.0"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/SETTINGS/1.0.0
+                      http://maven.apache.org/xsd/settings-1.0.0.xsd">
+
+  <activeProfiles>
+    <activeProfile>github</activeProfile>
+  </activeProfiles>
+
+  <profiles>
+    <profile>
+      <id>github</id>
+      <repositories>
+        <repository>
+          <id>central</id>
+          <url>https://repo1.maven.org/maven2</url>
+          <releases><enabled>true</enabled></releases>
+          <snapshots><enabled>true</enabled></snapshots>
+        </repository>
+        <repository>
+          <id>github-project-opal</id>
+          <name>GitHub project-opal Apache Maven Packages</name>
+          <url>https://maven.pkg.github.com/project-opal</url>
+        </repository>
+      </repositories>
+    </profile>
+  </profiles>
+
+  <servers>
+    <server>
+      <id>github-project-opal</id>
+      <username>USERNAME</username>
+      <password>TOKEN</password>
+    </server>
+  </servers>
+</settings>
+```
