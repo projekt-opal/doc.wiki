@@ -1,14 +1,9 @@
-## GitHub Maven Repository
+# GitHub Maven Repository: Configuration steps for OPAL
 
-### General information on GitHub
+### 1. Authentication
 
-* [Configuring Apache Maven for use with GitHub Package Registry](https://help.github.com/en/articles/configuring-apache-maven-for-use-with-github-package-registry)
-* [About GitHub Package Registry](https://help.github.com/en/articles/about-github-package-registry)
-* [Search for "Maven" in the GitHub community forums](https://github.community/t5/forums/searchpage/tab/message?q=maven)
+Use the page [Creating a personal access token for the command line](https://help.github.com/en/articles/creating-a-personal-access-token-for-the-command-line) and get a _TOKEN_ for your _USERNAME_. Both are needed in the next step.
 
-## Configuration steps for OPAL
-
-### 1. Authentication: [Creating a personal access token for the command line](https://help.github.com/en/articles/creating-a-personal-access-token-for-the-command-line)
 ### 2. Configuration of the repository
 Edit the file `~/.m2/settings.xml` and insert the code below.  
 Replace _USERNAME_ and _TOKEN_ with the data from the step above.
@@ -50,3 +45,9 @@ Replace _USERNAME_ and _TOKEN_ with the data from the step above.
   </servers>
 </settings>
 ```
+
+## General information on GitHub
+
+* [Configuring Apache Maven for use with GitHub Package Registry](https://help.github.com/en/articles/configuring-apache-maven-for-use-with-github-package-registry)
+* [About GitHub Package Registry](https://help.github.com/en/articles/about-github-package-registry)
+* [Search for "Maven" in the GitHub community forums](https://github.community/t5/forums/searchpage/tab/message?q=maven)
