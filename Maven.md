@@ -61,6 +61,9 @@ Edit the `pom.xml` of your project. Replace _REPOSITORY_ with the name of your G
 </distributionManagement>
 ```
 
+Now you should be able to execute `mvn deploy`.
+
+
 ## General information on GitHub
 
 * [Configuring Apache Maven for use with GitHub Package Registry](https://help.github.com/en/articles/configuring-apache-maven-for-use-with-github-package-registry)
