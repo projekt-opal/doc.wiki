@@ -1,3 +1,5 @@
+**Note**: We're not added to the beta right now. The following steps can not processed right now.
+
 # GitHub Maven Repository: Configuration steps for OPAL
 
 ### 1. Authentication
