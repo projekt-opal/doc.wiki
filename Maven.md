@@ -29,9 +29,9 @@ Replace _USERNAME_ and _TOKEN_ with the data from the step above.
           <snapshots><enabled>true</enabled></snapshots>
         </repository>
         <repository>
-          <id>github-project-opal</id>
-          <name>GitHub project-opal Apache Maven Packages</name>
-          <url>https://maven.pkg.github.com/project-opal</url>
+          <id>github-projekt-opal</id>
+          <name>GitHub projekt-opal Apache Maven Packages</name>
+          <url>https://maven.pkg.github.com/projekt-opal</url>
         </repository>
       </repositories>
     </profile>
@@ -39,7 +39,7 @@ Replace _USERNAME_ and _TOKEN_ with the data from the step above.
 
   <servers>
     <server>
-      <id>github-project-opal</id>
+      <id>github-projekt-opal</id>
       <username>USERNAME</username>
       <password>TOKEN</password>
     </server>
@@ -54,9 +54,9 @@ Edit the `pom.xml` of your project. Replace _REPOSITORY_ with the name of your G
 ```
 <distributionManagement>
    <repository>
-     <id>github-project-opal</id>
-     <name>GitHub project-opal Apache Maven Packages</name>
-     <url>https://maven.pkg.github.com/project-opal/REPOSITORY</url>
+     <id>github-projekt-opal</id>
+     <name>GitHub projekt-opal Apache Maven Packages</name>
+     <url>https://maven.pkg.github.com/projekt-opal/REPOSITORY</url>
    </repository>
 </distributionManagement>
 ```
