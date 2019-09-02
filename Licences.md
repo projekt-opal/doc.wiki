@@ -8,3 +8,5 @@
 * Licence Assistant: European Data Portal Licence Compatibility Matrix  
   https://www.europeandataportal.eu/en/content/licence-assistant-european-data-portal-licence-compatibility-matrix  
   http://www.europeandataportal.eu/sites/default/files/edp-licence-compatibility-published_v1_0.xlsx
+* OPAL D3.3: Lizenzübersicht  
+  https://drive.google.com/file/d/1pBQQtaHU6yWwPunKW_FWBv2ZtDQpdtpZ/view
