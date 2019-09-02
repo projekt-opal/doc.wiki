@@ -1,5 +1,7 @@
-* Open Data Rights Statement Vocabulary  
+* Open Data Rights Statement Vocabulary (ODRS)  
   http://schema.theodi.org/odrs/
+* Open Digital Rights Language (ODRL)  
+  https://www.w3.org/TR/odrl-model/
 * RDFLicense  
   https://old.datahub.io/dataset/rdflicense  
   https://core.ac.uk/download/pdf/148675196.pdf
