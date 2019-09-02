@@ -1,10 +1,5 @@
 * Open Data Rights Statement Vocabulary (ODRS)  
   http://schema.theodi.org/odrs/
-* Open Digital Rights Language (ODRL)  
-  https://www.w3.org/TR/odrl-model/
-* RDFLicense  
-  https://old.datahub.io/dataset/rdflicense  
-  https://core.ac.uk/download/pdf/148675196.pdf
 * Liste der Lizenzen - DCAT-AP.de  
   https://www.dcat-ap.de/def/licenses/
 * Licence Assistant: European Data Portal Licence Compatibility Matrix  
@@ -14,3 +9,11 @@
   https://drive.google.com/file/d/1pBQQtaHU6yWwPunKW_FWBv2ZtDQpdtpZ/view  
   Code for extraction:  
   https://github.com/projekt-opal/statistics
+
+## Related
+
+* Open Digital Rights Language (ODRL)  
+  https://www.w3.org/TR/odrl-model/
+* RDFLicense  
+  https://old.datahub.io/dataset/rdflicense  
+  https://core.ac.uk/download/pdf/148675196.pdf
