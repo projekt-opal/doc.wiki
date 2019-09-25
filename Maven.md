@@ -4,12 +4,12 @@
 
 ### 1. Authentication
 
-Use the page [Creating a personal access token for the command line](https://help.github.com/en/articles/creating-a-personal-access-token-for-the-command-line) and get a _TOKEN_ for your _USERNAME_. Both are needed in the next step.
+Use the page [Creating a personal access token for the command line](https://help.github.com/en/articles/creating-a-personal-access-token-for-the-command-line). You need to set the `read:packages` and `write:packages` scopes. You can copy the token only one time, directly after generation.
 
 ### 2. Add the repository to your system
 
 Edit the file `~/.m2/settings.xml` and insert the code below.  
-Replace _USERNAME_ and _TOKEN_ with the data from the step above.
+Replace _TOKEN_ with the data from the step above and replace also _USERNAME_ with your GitHub username.
 ```
 <settings xmlns="http://maven.apache.org/SETTINGS/1.0.0"
   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
