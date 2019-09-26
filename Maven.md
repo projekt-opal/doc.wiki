@@ -4,7 +4,7 @@
 
 ### 1. Authentication
 
-Use the page [Creating a personal access token for the command line](https://help.github.com/en/articles/creating-a-personal-access-token-for-the-command-line). You need to set the `read:packages` and `write:packages` scopes. You can copy the token only one time, directly after generation.
+Use the information in the GitHub article [Creating a personal access token for the command line](https://help.github.com/en/articles/creating-a-personal-access-token-for-the-command-line) to create a token at [GitHub settings: tokens](https://github.com/settings/tokens). You need to set the `read:packages` and `write:packages` scopes. You can copy the token only one time, directly after generation.
 
 ### 2. Add the repository to your system
 
