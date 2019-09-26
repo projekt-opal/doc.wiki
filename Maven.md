@@ -1,6 +1,12 @@
-**Note**: We're not added to the beta right now. The following steps can not processed right now.
-
 # GitHub Maven Repository: Configuration steps for OPAL
+
+## Using existing packages
+
+Currently, a manual download and installation of packages at GitHub is needed.
+That is described in the [OPAL common README](https://github.com/projekt-opal/common/blob/11da150b267d73e3f6f4b02bef1bf4f540906754/README.md) and 
+[Maven: Guide to installing 3rd party JARs](https://maven.apache.org/guides/mini/guide-3rd-party-jars-local.html).
+
+## Publishing at GitHub Maven Repository
 
 ### 1. Authentication
 
