@@ -2,7 +2,7 @@
 
 * Internal configuration in the [DICE wiki](https://wikis.uni-paderborn.de/dice/OPAL)
 * Textual documentation is available in the official  [deliverables](http://projekt-opal.de/en/results/deliverables/)
-* [[GitHub Maven Repository: Configuration steps for OPAL|Maven]]
+* [Example SPARQL queries](https://github.com/projekt-opal/statistics/wiki)
 
 ## Single components
 
