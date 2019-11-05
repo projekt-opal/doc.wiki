@@ -40,6 +40,7 @@ Add your login and encrypted password tp `~/.m2/settings.xml` using the followin
 	</server>
 </servers>
 ```
+Source: [AKSW]
 
 ### 4. Project configuration
 
@@ -58,6 +59,7 @@ Add the following information to your `pom.xml`
 	</snapshotRepository>
 </distributionManagement>
 ```
+Source: [AKSW]
 
 ### 5. Deployment: 
 
@@ -83,3 +85,24 @@ else
   echo "ERROR! Missing arguments. usage: mvn_deploy_cmd <path_to_project_folder> [mvn-arguments]"
 fi
 ```
+
+**Deployment without tests**
+
+Use the file `deploy-project-without-testing.sh` [MR]:
+
+```
+#!/bin/bash
+#check whether all parameters are there
+if test $# -ge 1
+then
+  ./deploy-project.sh $1 -DskipTests
+else
+  echo "ERROR! Missing arguments. usage: mvn_deploy_cmd <path_to_project_folder> [mvn-arguments]"
+fi
+```
+Source: [MR]
+
+### References
+
+* [MR] Thanks to Micha
+* [AKSW] https://wiki.aksw.org/private/infrastructure/aksw-responsibilities/maven
