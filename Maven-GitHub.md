@@ -1,3 +1,5 @@
+**Note**: For Maven, we're using AKSW instead of GitHub.
+
 # GitHub Maven Repository: Configuration steps for OPAL
 
 ## Using existing packages
