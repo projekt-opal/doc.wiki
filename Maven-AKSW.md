@@ -40,3 +40,46 @@ Add your login and encrypted password tp `~/.m2/settings.xml` using the followin
 	</server>
 </servers>
 ```
+
+### 4. Project configuration
+
+Add the following information to your `pom.xml`
+
+```
+<distributionManagement>
+	<repository>
+		<id>maven.aksw.internal</id>
+		<url>http://maven.aksw.org/archiva/repository/internal</url>
+	</repository>
+	<snapshotRepository>
+		<id>maven.aksw.snapshots</id>
+		<name>AKSW Snapshot Repository</name>
+		<url>http://maven.aksw.org/archiva/repository/snapshots</url>
+	</snapshotRepository>
+</distributionManagement>
+```
+
+### 5. Deployment: 
+
+Use the following script `deploy-project.sh` to deploy your component:
+
+```
+#!/bin/bash
+
+#check whether all parameters are there
+if test $# -ge 1
+then
+  #store the current directory and change to the jar directory
+  pushd $1
+  mvn clean package deploy -DaltDeploymentRepository=maven.aksw.internal::default::http://maven.aksw.org/repository/internal $2
+  #restore the current directory
+  popd
+  #check the status of the last command (mvn ...)
+  if [ $? != 0 ] 
+  then
+    pause
+  fi
+else
+  echo "ERROR! Missing arguments. usage: mvn_deploy_cmd <path_to_project_folder> [mvn-arguments]"
+fi
+```
