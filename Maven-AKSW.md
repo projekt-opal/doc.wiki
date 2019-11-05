@@ -1,6 +1,7 @@
 # Use artifacts
 
-Maven repository URL: https://maven.aksw.org/archiva/
+* Maven repository URL: https://maven.aksw.org/archiva/
+* OPAL artifacts: https://maven.aksw.org/archiva/#basicsearch/opal
 
 # Deploy artifacts
 
@@ -19,6 +20,7 @@ Add the generated password in `~/.m2/settings-security.xml` using the following 
   <master>{myGeneratedMasterPassword}</master>
 </settingsSecurity>
 ```
+Source: [MVN]
 
 ### 3. Setup: Encrypted AKSK password
 
@@ -40,7 +42,7 @@ Add your login and encrypted password tp `~/.m2/settings.xml` using the followin
 	</server>
 </servers>
 ```
-Source: [AKSW]
+Source: [MVN],[AKSW]
 
 ### 4. Project configuration
 
@@ -104,5 +106,6 @@ Source: [MR]
 
 ### References
 
-* [MR] Thanks to Micha
 * [AKSW] https://wiki.aksw.org/private/infrastructure/aksw-responsibilities/maven
+* [MR] Thanks to Micha
+* [MVN] https://maven.apache.org/guides/mini/guide-encryption.html
