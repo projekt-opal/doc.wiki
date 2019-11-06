@@ -1,7 +1,7 @@
 # Use artifacts
 
 * Maven repository URL: https://maven.aksw.org/archiva/
-* OPAL artifacts: https://maven.aksw.org/archiva/#basicsearch/opal
+* OPAL artifacts: https://maven.aksw.org/archiva/#browse/org.dice-research.opal
 
 # Deploy artifacts
 
