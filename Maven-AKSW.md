@@ -1,13 +1,37 @@
 # Use artifacts
 
-* Maven repository URL: https://maven.aksw.org/archiva/
-* OPAL artifacts: https://maven.aksw.org/archiva/#browse/org.dice-research.opal
+The URL for AKSW Maven repositories is https://maven.aksw.org/archiva/.
+
+To use artifacts hosted there, you have to edit your `pom.xml`. For instance, if you want to use version 1.* of OPAL common:
+
+```
+<dependencies>
+	<dependency>
+		<groupId>org.dice-research.opal</groupId>
+		<artifactId>common</artifactId>
+		<version>[1,2)</version>
+	</dependency>
+</dependencies>
+
+<repositories>
+	<repository>
+		<id>maven.aksw.internal</id>
+		<name>AKSW Repository</name>
+		<url>http://maven.aksw.org/archiva/repository/internal</url>
+	</repository>
+	<repository>
+		<id>maven.aksw.snapshots</id>
+		<name>AKSW Snapshot Repository</name>
+		<url>http://maven.aksw.org/archiva/repository/snapshots</url>
+	</repository>
+</repositories>
+```
 
 # Deploy artifacts
 
 ### 1. AKSW account
 
-An AKSW account is required to deploy artifacts.
+An AKSW account is required to deploy artifacts, see [LDAP].
 
 ### 2. Setup: Maven master password
 
@@ -107,5 +131,6 @@ Source: [MR]
 ### References
 
 * [AKSW] https://wiki.aksw.org/private/infrastructure/aksw-responsibilities/maven
+* [LDAP] https://wiki.aksw.org/public/new-phds
 * [MR] Thanks to Micha
 * [MVN] https://maven.apache.org/guides/mini/guide-encryption.html
