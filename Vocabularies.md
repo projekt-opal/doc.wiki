@@ -18,5 +18,7 @@
 ## Jena vocabularies  
 * https://jena.apache.org/documentation/javadoc/jena/index.html?org/apache/jena/vocabulary/package-summary.html
 
+## DCAT catalog values
+* https://op.europa.eu/en/web/eu-vocabularies/at-dataset/-/resource/dataset/data-theme
 
 ![](https://www.w3.org/TR/vocab-dcat/dcat-model.jpg)
