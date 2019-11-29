@@ -56,12 +56,12 @@ Add your login and encrypted password tp `~/.m2/settings.xml` using the followin
 <servers>
 	<server>
 		<id>maven.aksw.internal</id>
-		<username>AkswLogin</username>
+		<username>{myAkswLogin}</username>
 		<password>{myEnkryptedAkswPassword}</password>
 	</server>
 	<server>
 		<id>maven.aksw.snapshots</id>
-		<username>AkswLogin</username>
+		<username>{myAkswLogin}</username>
 		<password>{myEnkryptedAkswPassword}</password>
 	</server>
 </servers>
