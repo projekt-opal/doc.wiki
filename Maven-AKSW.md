@@ -76,6 +76,7 @@ Add the following information to your `pom.xml`
 <distributionManagement>
 	<repository>
 		<id>maven.aksw.internal</id>
+		<name>AKSW Repository</name>
 		<url>http://maven.aksw.org/archiva/repository/internal</url>
 	</repository>
 	<snapshotRepository>
