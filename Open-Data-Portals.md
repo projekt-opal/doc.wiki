@@ -5,7 +5,8 @@
 * GovData  
   https://www.govdata.de/
 * European Data Portal  
-  https://www.europeandataportal.eu/
+  https://www.europeandataportal.eu/  
+  https://gitlab.com/european-data-portal (source code)
 * MDM  
   https://www.mdm-portal.de/
 * Open Data Monitor  
