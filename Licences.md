@@ -3,6 +3,8 @@
 * Liste der Lizenzen - DCAT-AP.de  
   https://www.dcat-ap.de/def/licenses/
 * European Data Portal
+  * od-licenses.owl  
+    https://gitlab.com/european-data-portal/licensing-assistant/blob/master/src/main/resources/ontology/od-licenses.owl
   * Licence Compatibility Matrix  
     https://www.europeandataportal.eu/en/content/licence-assistant-european-data-portal-licence-compatibility-matrix  
     http://www.europeandataportal.eu/sites/default/files/edp-licence-compatibility-published_v1_0.xlsx
