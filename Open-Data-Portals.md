@@ -6,6 +6,7 @@
   https://www.govdata.de/
 * European Data Portal  
   https://www.europeandataportal.eu/  
+  https://www.europeandataportal.eu/de/what-we-do/factsheets-and-reports (docs)  
   https://gitlab.com/european-data-portal (source code)
 * MDM  
   https://www.mdm-portal.de/
