@@ -2,9 +2,12 @@
   http://schema.theodi.org/odrs/
 * Liste der Lizenzen - DCAT-AP.de  
   https://www.dcat-ap.de/def/licenses/
-* Licence Assistant: European Data Portal Licence Compatibility Matrix  
-  https://www.europeandataportal.eu/en/content/licence-assistant-european-data-portal-licence-compatibility-matrix  
-  http://www.europeandataportal.eu/sites/default/files/edp-licence-compatibility-published_v1_0.xlsx
+* European Data Portal
+  * Licence Compatibility Matrix  
+    https://www.europeandataportal.eu/en/content/licence-assistant-european-data-portal-licence-compatibility-matrix  
+    http://www.europeandataportal.eu/sites/default/files/edp-licence-compatibility-published_v1_0.xlsx
+  * Open Licence Assistant  
+    https://www.europeandataportal.eu/de/licence-assistant
 * OPAL D3.3: Lizenzübersicht  
   https://drive.google.com/file/d/1pBQQtaHU6yWwPunKW_FWBv2ZtDQpdtpZ/view  
   Code for extraction:  
