@@ -16,6 +16,10 @@
   https://open.nrw/
 * Kreis Paderborn: Geoportal  
   https://www.kreis-paderborn.de/kreis_paderborn/geoportal/
+* https://www.geoportal.de/portal/main/  
+  (Source: „Zugang zu Behördendaten für Digitalisierungsprojekte des mFUND“ – eine Veröffentlichung
+aus dem Arbeitsforum „Open Data und Behörden“)
+
 
 ## Resources
 
