@@ -8,6 +8,9 @@
   https://www.europeandataportal.eu/  
   https://www.europeandataportal.eu/de/what-we-do/factsheets-and-reports (docs)  
   https://gitlab.com/european-data-portal (source code)
+* EU Open Data portal  
+  https://data.europa.eu/euodp/en/data/  
+  (Difference to EDP: https://www.europeandataportal.eu/de/faq)
 * MDM  
   https://www.mdm-portal.de/
 * Open Data Monitor  
