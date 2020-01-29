@@ -13,8 +13,14 @@
   (Difference to EDP: https://www.europeandataportal.eu/de/faq)
 * MDM  
   https://www.mdm-portal.de/
+* OffeneDaten.de  
+  https://offenedaten.de/
+* Open Data Barometer  
+  https://opendatabarometer.org/
 * Open Data Monitor  
   https://opendatamonitor.eu/
+* OpenGeoEdu  
+  http://portal.opengeoedu.de/
 * Open.NRW  
   https://open.nrw/
 * Kreis Paderborn: Geoportal  
