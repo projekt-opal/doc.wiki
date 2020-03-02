@@ -22,3 +22,5 @@
 * RDFLicense  
   https://old.datahub.io/dataset/rdflicense  
   https://core.ac.uk/download/pdf/148675196.pdf
+* RDF describing Creative Commons licenses  
+  https://github.com/creativecommons/cc.licenserdf
