@@ -22,7 +22,8 @@
 ## Related
 
 * Open Digital Rights Language (**ODRL**)  
-  https://www.w3.org/TR/odrl-model/
+  https://www.w3.org/TR/odrl-model/  
+  https://www.w3.org/TR/odrl-vocab/
 * Open Data Rights Statement Vocabulary (**ODRS**)  
   http://schema.theodi.org/odrs/
 * RDFLicense  
