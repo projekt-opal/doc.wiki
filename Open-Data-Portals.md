@@ -21,6 +21,8 @@
   https://opendatamonitor.eu/
 * OpenGeoEdu  
   http://portal.opengeoedu.de/
+* OPAL - Open Data Portal Germany  
+  https://dice-research.org/OPAL
 * Open.NRW  
   https://open.nrw/
 * Kreis Paderborn: Geoportal  
