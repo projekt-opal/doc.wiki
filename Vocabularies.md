@@ -13,6 +13,8 @@
   https://joinup.ec.europa.eu/solution/dcat-application-profile-data-portals-europe/document/national-extensions-analysis-dcat-ap  
   Analysis of the DCAT-AP extensions (SC353DI07171)  
   https://joinup.ec.europa.eu/sites/default/files/document/2017-10/DCAT-AP%20extensions%20analysis_v1.00.pdf
+* DCAT-AP and its extensions: Context and evolution  
+  https://datos.gob.es/sites/default/files/doc/file/report_dcat-ap_and_its_extensions.pdf
 
 ## Data Quality Vocabulary Application Profile Germany (DCAT-AP.de)  
 * https://www.dcat-ap.de/def/
