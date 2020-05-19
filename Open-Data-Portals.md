@@ -34,6 +34,9 @@ aus dem Arbeitsforum „Open Data und Behörden“)
 
 ## Resources
 
+* DNB - Deutsche Nationalbibliothek  
+  https://www.dnb.de/DE/Professionell/Metadatendienste/Datenbezug/LDS/lds.html  
+  https://data.dnb.de/opendata/
 * Open.NRW: Kommentierte Linkliste  
   https://open.nrw/kommentierte-linkliste
 * Zenodo: Linked Data  
