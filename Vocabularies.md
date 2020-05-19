@@ -3,6 +3,11 @@
 * https://www.w3.org/TR/vocab-dcat/dcat-model.jpg
 * https://www.w3.org/TR/vocab-dcat-2/
 
+### DCAT extensions
+
+* DCAT Version 2 Implementation Report  
+  https://w3c.github.io/dxwg/dcat-implementation-report/
+
 ## DCAT Application Profile for data portals in Europe (DCAT-AP)  
 * https://joinup.ec.europa.eu/solution/dcat-application-profile-data-portals-europe/releases
 * https://joinup.ec.europa.eu/sites/default/files/distribution/access_url/2019-05/ef3c9392-e38a-40d0-8bf0-b5a847ffae49/DCAT-AP_1.2.1.PNG
