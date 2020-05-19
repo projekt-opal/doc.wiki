@@ -31,6 +31,13 @@
   (Source: „Zugang zu Behördendaten für Digitalisierungsprojekte des mFUND“ – eine Veröffentlichung
 aus dem Arbeitsforum „Open Data und Behörden“)
 
+### Europe
+
+* About DCAT Application Profile for data portals in Europe -> 8. DCAT-AP users  
+  https://joinup.ec.europa.eu/solution/dcat-application-profile-data-portals-europe/about
+* DCAT-AP and its extensions: Context and evolution -> 3. National Extension of DCAT-AP  
+  https://datos.gob.es/sites/default/files/doc/file/report_dcat-ap_and_its_extensions.pdf
+
 
 ## Resources
 
