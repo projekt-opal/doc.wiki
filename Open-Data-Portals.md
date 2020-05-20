@@ -7,7 +7,8 @@
 * European Data Portal  
   https://www.europeandataportal.eu/  
   https://www.europeandataportal.eu/de/what-we-do/factsheets-and-reports (docs)  
-  https://gitlab.com/european-data-portal (source code)
+  https://gitlab.com/european-data-portal (source code)  
+  https://www.europeandataportal.eu/sparql (SPARQL endpoint)
 * EU Open Data portal  
   https://data.europa.eu/euodp/en/data/  
   (Difference to EDP: https://www.europeandataportal.eu/de/faq)
