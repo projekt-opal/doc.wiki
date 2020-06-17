@@ -20,3 +20,8 @@
 
 This work has been supported by the German Federal Ministry of Transport and Digital Infrastructure (BMVI) in the project [Open Data Portal Germany (OPAL)](http://projekt-opal.de/) (funding code 19F2028A).
 ```
+
+## Examples
+
+- Java component: [Civet](https://github.com/projekt-opal/civet)
+- Docker component: [Demo](https://github.com/projekt-opal/demo)
