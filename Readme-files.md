@@ -7,8 +7,10 @@
   How to configure the component, e.g.
   * Creation of a .env file including the required variables
   * Dependencies to add into a Maven pom.xml file
-* **Example**  
-  * For configurations: All possible keys and examples for possible values
+* **Example** (How to use)  
+  * For configurations:  
+    All possible keys and examples for possible values  
+    If provided, URLs to use the component
   * For programs: Example input, run commands, example output
 * **Optional: Notes**, e.g. if additional information is in a wiki
 * **Credits**
