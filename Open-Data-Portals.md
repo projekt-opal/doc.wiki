@@ -42,6 +42,8 @@ aus dem Arbeitsforum „Open Data und Behörden“)
 
 ## Resources
 
+* Open Data Portal Watch  
+  https://data.wu.ac.at/portalwatch
 * DNB - Deutsche Nationalbibliothek  
   https://www.dnb.de/DE/Professionell/Metadatendienste/Datenbezug/LDS/lds.html  
   https://data.dnb.de/opendata/
